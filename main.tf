@@ -6,6 +6,7 @@ resource "aws_vpc" "main" {
 #expense-dev
   tags = merge(
     var.common_tags,
+    var.vpc_tags,
     {
       Name = local.resource_name
     }
